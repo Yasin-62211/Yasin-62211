@@ -81,7 +81,7 @@ Hamdard University Bangladesh
 
 Currently pursuing my undergraduate studies.
 
-### 🌍 Intended Higher Studies
+### 🌍 Intended Higher Studies in Italy, 🇮🇹
 **Bachelor's in Environmental Science & Civil Protection**
 
 **🇮🇹 Università Politecnica delle Marche (UNIVPM), Italy**

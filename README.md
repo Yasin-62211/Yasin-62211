@@ -6,6 +6,11 @@
 
 <h1 align="center">MD YASIN 🌿</h1>
 
+### Personal Information
+- Name: MD YASIN
+- Nationality: Bangladeshi 🇧🇩
+- Passport: A21132946
+
 <h3 align="center">
 Computer Science & Engineering Student
 </h3>

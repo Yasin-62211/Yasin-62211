@@ -7,9 +7,10 @@
 <h1 align="center">MD YASIN 🌿</h1>
 
 ### Personal Information
-- Name: MD YASIN
-- Nationality: Bangladeshi 🇧🇩
-- Passport: A21132946
+- **Name:** MD YASIN
+- **Date of Birth:** 01 October 2004
+- **Nationality:** Bangladeshi 🇧🇩
+- **Passport:** A21132946
 
 <h3 align="center">
 Computer Science & Engineering Student

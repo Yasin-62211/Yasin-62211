@@ -7,7 +7,7 @@
 <h1 align="center">MD YASIN 🌿</h1>
 
 ### Personal Information
-- **Name:** MD YASIN
+- ***Name:*** MD YASIN
 - **Date of Birth:** 01 October 2004
 - **Nationality:** Bangladeshi 🇧🇩
 - **Passport:** A21132946
